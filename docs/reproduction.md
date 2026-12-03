@@ -2,14 +2,14 @@
 
 ## 核对成绩与绘图
 
-从仓库根目录执行以下命令。重绘需要 Python 3.11 或以上、NumPy、SciPy、Matplotlib 和 `FandolHei` 或 `Noto Sans CJK SC` 等中文字体。绘图输出是三个独立 SVG。点云案例图已有 300 dpi 成品。
+从仓库根目录执行以下命令。重绘需要 Python 3.11 或以上、NumPy、SciPy、Matplotlib 和 `FandolHei` 或 `Noto Sans CJK SC` 等中文字体。训练曲线、八类成绩和逐件配对结果均输出为 SVG。
 
 ```bash
 python3 scripts/verify_course_scores.py
 python3 scripts/plot_course_report.py
 ```
 
-如果原工作区中还保留签名的案例数组，用 `--archive-root /你的/实验工作区` 重画点云案例。该路径下应有 `artifacts/pcn-frontier/ops`。脚本逐个检查原始扫描、B17 预测和真值数组的 SHA-256，再渲染图像。[案例文件索引](evidence/qualitative-cases.json)
+如果原工作区中还保留签名的案例数组，用 `--archive-root /你的/实验工作区` 重画补全案例和短程修正的覆盖变化图。该路径下应有 `artifacts/pcn-frontier/ops`。脚本检查扫描、预测和真值数组的 SHA-256，再渲染 300 dpi 图像。[案例文件索引](evidence/qualitative-cases.json)
 
 在已配置 `pandoc` alias 的 WSL 中安装 PyMuPDF 后，用同一 Markdown 生成 PDF。脚本把 SVG 转为矢量 PDF，再从交互式 Zsh 调用 `pandoc` alias，沿用其 XeLaTeX、中文字体和版式配置。
 

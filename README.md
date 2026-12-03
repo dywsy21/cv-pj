@@ -14,7 +14,7 @@
 python3 scripts/verify_course_scores.py
 ```
 
-该命令用保留的逐物体分数复算正式短程对照的两种测试范围、八类宏平均与配对差。安装 NumPy、SciPy、Matplotlib 和中文无衬线字体后，可用 `python3 scripts/plot_course_report.py` 重画三张矢量图。案例图由原测试和验证坐标渲染，完整坐标留在实验档案中。 [绘图与训练复现](docs/reproduction.md)
+该命令用保留的逐物体分数复算正式短程对照的两种测试范围、八类宏平均与配对差。安装 NumPy、SciPy、Matplotlib 和中文无衬线字体后，可用 `python3 scripts/plot_course_report.py` 重画训练和测试数据图。案例与覆盖变化图用原测试和验证坐标渲染，完整坐标留在实验档案中。 [绘图与训练复现](docs/reproduction.md)
 
 | 源码 | 用途 |
 | --- | --- |

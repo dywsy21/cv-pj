@@ -28,21 +28,33 @@ def stage_report(directory):
         else:
             copyfile(source, directory / relative)
 
-        # The shared profile takes the image alt text as the LaTeX caption.
         caption = match[2].replace("`", "").replace("%", "％")
-        # Keep the image inline so Pandoc does not wrap the shared profile's figure in another figure.
-        return f"![{caption}]({relative.as_posix()})\u200b"
+        return (
+            "```{=latex}\n"
+            "\\begin{figure}[H]\n"
+            "\\centering\n"
+            f"\\includegraphics[width=0.9\\textwidth]{{{relative.as_posix()}}}\n"
+            f"\\caption{{{caption}}}\n"
+            "\\end{figure}\n"
+            "```"
+        )
 
     body = FIGURE.sub(renderable_figure, body)
+    body = body.replace("\n## 实验结果\n", "\n```{=latex}\n\\clearpage\n```\n\n## 实验结果\n", 1)
     body = re.sub(r"^(#{1,4} .+)$", r"\1 {-}", body, flags=re.M)
-    caption_style = (
+    layout = (
         "```{=latex}\n"
         "\\captionsetup{labelsep=period,skip=5pt}\n"
         "\\setlength{\\intextsep}{8pt}\n"
+        # XeLaTeX's print glyph otherwise extracts as a Unicode hyphen.
+        "\\newcommand{\\listingminus}{"
+        "\\special{pdf:code /Span <</ActualText <FEFF002D>>> BDC}"
+        "\\char45\\special{pdf:code EMC}}\n"
+        "\\lstset{numbers=none,literate={-}{{\\listingminus}}1}\n"
         "```\n\n"
     )
     staged = directory / "report.md"
-    staged.write_text(caption_style + body, encoding="utf-8")
+    staged.write_text(layout + body, encoding="utf-8")
     return staged
 
 
