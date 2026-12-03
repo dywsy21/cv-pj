@@ -8,7 +8,7 @@
 | [test-short-s17-paired.json](test-short-s17-paired.json) | `B−Qstar` 和 `B−A` 的原始配对差、逐类统计和 10,000 次 bootstrap 区间。F 差按百分点。|
 | [test-pcn-baselines.csv](test-pcn-baselines.csv) | PCN A/B/C 三个种子及零步公开权重的两种测试范围。|
 | [flow-matching-experiments.json](flow-matching-experiments.json) | 早期噪声和有界条件流测试、六源速度场、直接回归对照，以及扩量训练、第二视角、原生解码器和推断噪声的验证或训练留出结果。含各原件相对路径和 SHA-256。|
-| [短程 A/B](train-short-ab-s17.csv)、[E10](train-e10-s17.csv)、[PCN](train-pcn-s17.csv)、[清洁母干](train-clean-backbones.csv) | 图 2 的训练数值。短程 A/B 各 44 条，E10 为已存档的 92 条接续记录。清洁母干保留每轮已记录批次的平均值。|
+| [短程 A/B](train-short-ab-s17.csv)、[E10](train-e10-s17.csv)、[PCN](train-pcn-s17.csv)、[清洁母干](train-clean-backbones.csv) | 报告图 1 使用短程 B 的 44 条训练记录。这里也保留短程 A、E10、基础 PCN 和清洁母干的训练数值。|
 | [清洁母干验证](validation-clean-backbones.csv) · [入选与终点](validation-clean-selected.csv) | Hyper-PCN 和 SymmCompletion 的官方／严格验证时点。轮编号从 0 开始。|
 | [短程三模型融合](validation-short-ensemble.json) | 官方验证 800 件和按几何组隔离的 670 件。这里的 F 沿用原件的 0–1 比例。|
 | [正式和验证案例](qualitative-cases.json) | 三件案例的原物体键、两种预测的逐件分数和原始 NumPy 文件 SHA-256。|

@@ -13,7 +13,7 @@ import matplotlib.pyplot as plt
 from matplotlib.colors import to_rgb
 from matplotlib.font_manager import fontManager
 from matplotlib.lines import Line2D
-from matplotlib.patches import FancyArrowPatch, FancyBboxPatch, Patch
+from matplotlib.patches import FancyArrowPatch, FancyBboxPatch
 from matplotlib.ticker import MaxNLocator
 import numpy as np
 from scipy.spatial import cKDTree
@@ -113,66 +113,28 @@ def pipeline(output):
     save(fig, output / "b17-pipeline.svg")
 
 
-def tidy_axis(ax, name, xlabel, units="总损失"):
-    ax.set_title(name, loc="left", weight="bold", pad=10)
-    ax.set_xlabel(xlabel, labelpad=5)
-    ax.set_ylabel(units, labelpad=6)
-    ax.set_axisbelow(True)
-    ax.yaxis.grid(True, color=GRID, lw=0.68)
-    ax.yaxis.set_major_locator(MaxNLocator(4))
-    ax.margins(x=0.04, y=0.13)
-
-
 def centered_median(values, window):
     radius = window // 2
     return [float(np.median(values[max(0, i - radius):i + radius + 1])) for i in range(len(values))]
 
 
 def training(evidence, output):
-    fig, axes = plt.subplots(2, 2, figsize=(10.85, 5.25))
-    fig.subplots_adjust(left=0.11, right=0.97, bottom=0.12, top=0.91, wspace=0.33, hspace=0.70)
-    baseline, clean, e10, short = axes.flat
-
-    rows = read_rows(evidence, "train-pcn-s17.csv")
-    for arm, color, style in (("A", MUTED, "--"), ("B", BLUE, ":"), ("C", TEAL, "-")):
-        values = [row for row in rows if row["arm"] == arm]
-        epochs = sorted({int(row["epoch"]) for row in values})
-        means = [np.mean([float(row["loss_raw"]) for row in values if int(row["epoch"]) == epoch])
-                 for epoch in epochs]
-        baseline.plot(epochs, means, label=arm, color=color, ls=style, lw=1.7)
-    tidy_axis(baseline, "PCN 微调 · 种子 17", "训练轮次")
-    baseline.set_xticks([1, 3, 5, 7, 10])
-    baseline.legend(ncols=3, loc="upper right", handlelength=1.6, columnspacing=0.8, fontsize=10)
-
-    rows = read_rows(evidence, "train-clean-backbones.csv")
-    for model, name, color, style in (("hyper", "Hyper-PCN", TEAL, "-"),
-                                      ("symm", "SymmCompletion", BLUE, "--")):
-        values = [row for row in rows if row["model"] == model and row["total"]]
-        clean.plot([int(row["epoch"]) for row in values], [float(row["total"]) for row in values],
-                   label=name, color=color, ls=style, lw=1.45)
-    tidy_axis(clean, "清洁轨母干 · 随机初始化", "训练轮编号")
-    clean.set_xticks([0, 100, 200, 300, 420])
-    clean.legend(loc="upper right", fontsize=10)
-
-    rows = read_rows(evidence, "train-e10-s17.csv")
-    x = [int(row["step"]) / 1000 for row in rows]
-    y = [float(row["loss"]) for row in rows]
-    e10.scatter(x, y, s=7, color=BLUE, alpha=0.32, edgecolors="none", zorder=2)
-    e10.plot(x, centered_median(y, 9), color=BLUE, lw=1.65)
-    tidy_axis(e10, "公开轨 E10 · 保留的训练记录", "优化步数（千步）")
-    e10.set_xticks([22, 26, 30, 34, 36.2])
-
     rows = read_rows(evidence, "train-short-ab-s17.csv")
-    for arm, color, style in (("A", RUST, "--"), ("B", TEAL, "-")):
-        values = [row for row in rows if row["arm"] == arm]
-        x = [int(row["step"]) for row in values]
-        y = [float(row["total"]) for row in values]
-        if arm == "B":
-            short.scatter(x, y, s=11, color=color, alpha=0.32, edgecolors="none", zorder=2)
-        short.plot(x, centered_median(y, 7), color=color, ls=style, lw=1.7, label=arm)
-    tidy_axis(short, "短程 A/B · 两轮等预算训练", "优化步数")
-    short.set_xticks([0, 320, 640, 960, 1280])
-    short.legend(ncols=2, loc="upper right", handlelength=1.7, columnspacing=1.0, fontsize=10)
+    records = [row for row in rows if row["arm"] == "B"]
+    steps = [int(row["step"]) for row in records]
+    losses = [float(row["total"]) for row in records]
+
+    fig, ax = plt.subplots(figsize=(8.1, 2.45))
+    fig.subplots_adjust(left=0.12, right=0.975, bottom=0.22, top=0.94)
+    ax.scatter(steps, losses, s=22, color=TEAL, alpha=0.36, edgecolors="none", zorder=2)
+    ax.plot(steps, centered_median(losses, 7), color=TEAL, lw=1.8)
+    ax.set_xlabel("训练步数", labelpad=5)
+    ax.set_ylabel("总损失", labelpad=7)
+    ax.set_xticks([0, 320, 640, 960, 1280])
+    ax.set_axisbelow(True)
+    ax.yaxis.grid(True, color=GRID, lw=0.68)
+    ax.yaxis.set_major_locator(MaxNLocator(4))
+    ax.margins(x=0.025, y=0.12)
     save(fig, output / "training-loss.svg")
 
 
@@ -210,9 +172,10 @@ def category_effects(evidence, output):
     save(fig, output / "test-category-effects.svg")
 
 
-def load_signed_clouds(case, root):
+def load_signed_clouds(case, root, roles):
     result = {}
-    for role, expected in case["arrays"].items():
+    for role in roles:
+        expected = case["arrays"][role]
         path = root / case["archive"] / case["group"] / f"{role}.npy"
         with path.open("rb") as stream:
             if hashlib.file_digest(stream, "sha256").hexdigest() != expected:
@@ -237,28 +200,25 @@ def fixed_camera():
 
 
 def geometry(evidence, archive_root, output):
-    cases = json.loads((evidence / "qualitative-cases.json").read_text())
-    labels = {"lower-cd": "沙发 · 测试集 CD 改善", "higher-cd": "汽车 · 测试集 CD 退化",
-              "regressed": "灯具 · 验证集 CD、F 同时退化"}
-    roles = ("raw", "Qstar", "B", "gt")
-    headers = ("残缺扫描", "E10 + MLS", "B17 完整预测", "完整真值")
-    colors = (BLUE, "#566989", TEAL, "#6d7c86")
-    case_arrays = [load_signed_clouds(case, archive_root) for case in cases]
+    cases = {case["group"]: case for case in json.loads((evidence / "qualitative-cases.json").read_text())}
+    rows = (("lower-cd", "沙发（测试集）"), ("regressed", "灯具（验证集）"))
+    roles = ("raw", "B", "gt")
+    headers = ("残缺扫描", "B17 补全", "完整真值")
+    colors = (BLUE, TEAL, "#6d7c86")
     camera = fixed_camera()
-    all_projected = [np.concatenate([cloud @ camera for cloud in batch.values()]) for batch in case_arrays]
-    span = np.max([np.ptp(points, axis=0) for points in all_projected], axis=0)
 
-    fig, axes = plt.subplots(len(cases), 4, figsize=(10.8, 5.9))
-    fig.subplots_adjust(left=0.03, right=0.97, bottom=0.095, top=0.865, hspace=0.37, wspace=0.13)
-    for row_no, (case, clouds, extents) in enumerate(zip(cases, case_arrays, all_projected, strict=True)):
-        center = (extents.max(axis=0) + extents.min(axis=0)) / 2
-        baseline, result = case["scores"]["Qstar"], case["scores"]["B"]
-        delta_cd = result["cd_l1_x1000"] - baseline["cd_l1_x1000"]
-        delta_f = result["f_at_0_01_percent"] - baseline["f_at_0_01_percent"]
+    fig, axes = plt.subplots(len(rows), len(roles), figsize=(9.0, 4.25))
+    fig.subplots_adjust(left=0.06, right=0.96, bottom=0.12, top=0.885, hspace=0.46, wspace=0.12)
+    for row_no, (group, label) in enumerate(rows):
+        clouds = load_signed_clouds(cases[group], archive_root, roles)
+        projected = {role: cloud @ camera for role, cloud in clouds.items()}
+        combined = np.concatenate(list(projected.values()))
+        span = np.ptp(combined, axis=0)
+        center = (combined.max(axis=0) + combined.min(axis=0)) / 2
         # Mark misses in the GT panel with the same strict threshold used for recall.
         misses = cKDTree(clouds["B"]).query(clouds["gt"], k=1)[0] >= 0.01
         for col, (role, color, header) in enumerate(zip(roles, colors, headers, strict=True)):
-            points = clouds[role] @ camera - center
+            points = projected[role] - center
             order = np.argsort(points[:, 2], kind="stable")
             depth = np.clip(points[:, 2] / span[2] + 0.5, 0, 1)
             tone = (0.55 + 0.43 * depth)[:, None]
@@ -268,21 +228,17 @@ def geometry(evidence, archive_root, output):
             tinted = 1 - tone * (1 - base)
             ax = axes[row_no, col]
             ax.scatter(points[order, 0], points[order, 1], color=tinted[order],
-                       s=2.4 if role == "raw" else 0.38, edgecolors="none")
+                       s=2.4 if role == "raw" else 0.48, edgecolors="none")
             ax.set(xlim=(-span[0] * 0.56, span[0] * 0.56), ylim=(-span[1] * 0.54, span[1] * 0.54))
             ax.set_aspect("equal")
             ax.axis("off")
             if row_no == 0:
                 ax.set_title(header, fontsize=12, weight="bold", color=color, pad=17)
-        bbox = axes[row_no, 0].get_position()
-        fig.text(0.051, bbox.y0 - 0.022, labels[case["group"]], weight="bold", va="center")
-        fig.text(0.94, bbox.y0 - 0.022, f"ΔCD {delta_cd:+.3f}    ΔF {delta_f:+.2f} 个百分点",
-                 ha="right", va="center", color=MUTED)
-        if row_no + 1 < len(cases):
-            fig.add_artist(Line2D([0.05, 0.95], [bbox.y0 - 0.052] * 2,
+        below = axes[row_no, 0].get_position(original=True).y0
+        fig.text(0.067, below - 0.028, label, weight="bold", va="center")
+        if row_no + 1 < len(rows):
+            fig.add_artist(Line2D([0.06, 0.96], [below - 0.067] * 2,
                                   transform=fig.transFigure, color=GRID, linewidth=0.75))
-    fig.legend(handles=[Patch(facecolor=RUST, label="真值中未在 0.01 内被 B17 命中的点")],
-               loc="lower center", bbox_to_anchor=(0.5, -0.005), fontsize=9, handlelength=0.8)
     save(fig, output / "completion-cases.png")
 
 
