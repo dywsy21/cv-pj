@@ -1,0 +1,340 @@
+{
+  "canonical_archive_sha256": "3e2d6df7d5bbf2c556005f2040b9f57d525942890a8eded62d387b6bd0c7b8c3",
+  "excluded_train_keys": [
+    "03001627/2314a3400230f50d14038d588fd1342f",
+    "03001627/2b69e899da0c15cfb40f0ac0fb9a650d",
+    "03001627/3230b6c7f396afff19fb4103277a6b93",
+    "03001627/4e664dae1bafe49f19fb4103277a6b93",
+    "03001627/7b405c1d6d2dbea9f91663a74ccd2338",
+    "03001627/aa7489c9c7cd0c1dc3a1be62b60323a7",
+    "03001627/fcff900ce37820983f7e27638e63d848",
+    "04256520/1878633a36518ffc19fb4103277a6b93",
+    "04256520/2d1ebd7356968c0919fb4103277a6b93",
+    "04256520/608936a307740f5df7628281ecb18112",
+    "04256520/79fba03fadd8c00ef10b04ee8b1c6914",
+    "04256520/7d8e6b132c64d909b161f36d4e309050",
+    "04256520/8920c0e0737409e29f2349486c570dd4",
+    "04379243/8b8152865839a79719fb4103277a6b93"
+  ],
+  "exclusion_scope": "training only",
+  "filtered_train_object_count": 28960,
+  "manifest_sha256": "ead83212d420fcee5fc461603e76bb88131f3faadeb6132e8657cfa04386c9d2",
+  "matches": [
+    {
+      "gt_bytes": 568456,
+      "gt_crc32": "2807b9ef",
+      "gt_sha256": "061bcbcf757d287a4ec8eec48c1f5093db50502fa4b9cea2ea231c72a7e45f68",
+      "holdout_matches": [
+        {
+          "archive_member": "ShapeNetCompletion/val/complete/04256520/2314a3400230f50d14038d588fd1342f.pcd",
+          "exact_partial_train_views": [],
+          "gt_crc32": "2807b9ef",
+          "gt_sha256": "061bcbcf757d287a4ec8eec48c1f5093db50502fa4b9cea2ea231c72a7e45f68",
+          "key": "04256520/2314a3400230f50d14038d588fd1342f",
+          "model_id": "2314a3400230f50d14038d588fd1342f",
+          "reason": "Byte-identical complete point cloud occurs in the official training and holdout splits.",
+          "split": "val",
+          "taxonomy_id": "04256520"
+        }
+      ],
+      "train_archive_member": "ShapeNetCompletion/train/complete/03001627/2314a3400230f50d14038d588fd1342f.pcd",
+      "train_key": "03001627/2314a3400230f50d14038d588fd1342f",
+      "train_model_id": "2314a3400230f50d14038d588fd1342f",
+      "train_taxonomy_id": "03001627"
+    },
+    {
+      "gt_bytes": 587186,
+      "gt_crc32": "b2aaffee",
+      "gt_sha256": "2b2cd7569bc39bc9072abee7033f909d55fad397613f630beebb8c71a5ca9d6a",
+      "holdout_matches": [
+        {
+          "archive_member": "ShapeNetCompletion/test/complete/04256520/2b69e899da0c15cfb40f0ac0fb9a650d.pcd",
+          "exact_partial_train_views": [],
+          "gt_crc32": "b2aaffee",
+          "gt_sha256": "2b2cd7569bc39bc9072abee7033f909d55fad397613f630beebb8c71a5ca9d6a",
+          "key": "04256520/2b69e899da0c15cfb40f0ac0fb9a650d",
+          "model_id": "2b69e899da0c15cfb40f0ac0fb9a650d",
+          "reason": "Byte-identical complete point cloud occurs in the official training and holdout splits.",
+          "split": "test",
+          "taxonomy_id": "04256520"
+        }
+      ],
+      "train_archive_member": "ShapeNetCompletion/train/complete/03001627/2b69e899da0c15cfb40f0ac0fb9a650d.pcd",
+      "train_key": "03001627/2b69e899da0c15cfb40f0ac0fb9a650d",
+      "train_model_id": "2b69e899da0c15cfb40f0ac0fb9a650d",
+      "train_taxonomy_id": "03001627"
+    },
+    {
+      "gt_bytes": 583625,
+      "gt_crc32": "571e51df",
+      "gt_sha256": "64b2cb5d4c87a9c03b449937b9582881d79133cdf4f0da51b8cb960bee21edb4",
+      "holdout_matches": [
+        {
+          "archive_member": "ShapeNetCompletion/test/complete/04256520/3230b6c7f396afff19fb4103277a6b93.pcd",
+          "exact_partial_train_views": [],
+          "gt_crc32": "571e51df",
+          "gt_sha256": "64b2cb5d4c87a9c03b449937b9582881d79133cdf4f0da51b8cb960bee21edb4",
+          "key": "04256520/3230b6c7f396afff19fb4103277a6b93",
+          "model_id": "3230b6c7f396afff19fb4103277a6b93",
+          "reason": "Byte-identical complete point cloud occurs in the official training and holdout splits.",
+          "split": "test",
+          "taxonomy_id": "04256520"
+        }
+      ],
+      "train_archive_member": "ShapeNetCompletion/train/complete/03001627/3230b6c7f396afff19fb4103277a6b93.pcd",
+      "train_key": "03001627/3230b6c7f396afff19fb4103277a6b93",
+      "train_model_id": "3230b6c7f396afff19fb4103277a6b93",
+      "train_taxonomy_id": "03001627"
+    },
+    {
+      "gt_bytes": 575971,
+      "gt_crc32": "95a1b536",
+      "gt_sha256": "f513fd83291e07b1f9eebbf7c9fdef6ff3a2f5f56507219f8c550e538c86cfd7",
+      "holdout_matches": [
+        {
+          "archive_member": "ShapeNetCompletion/test/complete/04256520/4e664dae1bafe49f19fb4103277a6b93.pcd",
+          "exact_partial_train_views": [],
+          "gt_crc32": "95a1b536",
+          "gt_sha256": "f513fd83291e07b1f9eebbf7c9fdef6ff3a2f5f56507219f8c550e538c86cfd7",
+          "key": "04256520/4e664dae1bafe49f19fb4103277a6b93",
+          "model_id": "4e664dae1bafe49f19fb4103277a6b93",
+          "reason": "Byte-identical complete point cloud occurs in the official training and holdout splits.",
+          "split": "test",
+          "taxonomy_id": "04256520"
+        }
+      ],
+      "train_archive_member": "ShapeNetCompletion/train/complete/03001627/4e664dae1bafe49f19fb4103277a6b93.pcd",
+      "train_key": "03001627/4e664dae1bafe49f19fb4103277a6b93",
+      "train_model_id": "4e664dae1bafe49f19fb4103277a6b93",
+      "train_taxonomy_id": "03001627"
+    },
+    {
+      "gt_bytes": 582659,
+      "gt_crc32": "422bbda8",
+      "gt_sha256": "f1a2c2c8d7e365b826ce2c314394cf132f34cd921dd8593280726badacfcfd5c",
+      "holdout_matches": [
+        {
+          "archive_member": "ShapeNetCompletion/val/complete/04256520/7b405c1d6d2dbea9f91663a74ccd2338.pcd",
+          "exact_partial_train_views": [],
+          "gt_crc32": "422bbda8",
+          "gt_sha256": "f1a2c2c8d7e365b826ce2c314394cf132f34cd921dd8593280726badacfcfd5c",
+          "key": "04256520/7b405c1d6d2dbea9f91663a74ccd2338",
+          "model_id": "7b405c1d6d2dbea9f91663a74ccd2338",
+          "reason": "Byte-identical complete point cloud occurs in the official training and holdout splits.",
+          "split": "val",
+          "taxonomy_id": "04256520"
+        }
+      ],
+      "train_archive_member": "ShapeNetCompletion/train/complete/03001627/7b405c1d6d2dbea9f91663a74ccd2338.pcd",
+      "train_key": "03001627/7b405c1d6d2dbea9f91663a74ccd2338",
+      "train_model_id": "7b405c1d6d2dbea9f91663a74ccd2338",
+      "train_taxonomy_id": "03001627"
+    },
+    {
+      "gt_bytes": 588304,
+      "gt_crc32": "81230401",
+      "gt_sha256": "00d9f980121a4ac42cc4818ca65b905afcef5cda4cdc881100c31f380200c1f6",
+      "holdout_matches": [
+        {
+          "archive_member": "ShapeNetCompletion/test/complete/04256520/aa7489c9c7cd0c1dc3a1be62b60323a7.pcd",
+          "exact_partial_train_views": [],
+          "gt_crc32": "81230401",
+          "gt_sha256": "00d9f980121a4ac42cc4818ca65b905afcef5cda4cdc881100c31f380200c1f6",
+          "key": "04256520/aa7489c9c7cd0c1dc3a1be62b60323a7",
+          "model_id": "aa7489c9c7cd0c1dc3a1be62b60323a7",
+          "reason": "Byte-identical complete point cloud occurs in the official training and holdout splits.",
+          "split": "test",
+          "taxonomy_id": "04256520"
+        }
+      ],
+      "train_archive_member": "ShapeNetCompletion/train/complete/03001627/aa7489c9c7cd0c1dc3a1be62b60323a7.pcd",
+      "train_key": "03001627/aa7489c9c7cd0c1dc3a1be62b60323a7",
+      "train_model_id": "aa7489c9c7cd0c1dc3a1be62b60323a7",
+      "train_taxonomy_id": "03001627"
+    },
+    {
+      "gt_bytes": 586557,
+      "gt_crc32": "796c317a",
+      "gt_sha256": "3270d5d5bca8d277acf064dacc14f1d046b93ebd85036b2731b1862d478da734",
+      "holdout_matches": [
+        {
+          "archive_member": "ShapeNetCompletion/test/complete/04256520/fcff900ce37820983f7e27638e63d848.pcd",
+          "exact_partial_train_views": [],
+          "gt_crc32": "796c317a",
+          "gt_sha256": "3270d5d5bca8d277acf064dacc14f1d046b93ebd85036b2731b1862d478da734",
+          "key": "04256520/fcff900ce37820983f7e27638e63d848",
+          "model_id": "fcff900ce37820983f7e27638e63d848",
+          "reason": "Byte-identical complete point cloud occurs in the official training and holdout splits.",
+          "split": "test",
+          "taxonomy_id": "04256520"
+        }
+      ],
+      "train_archive_member": "ShapeNetCompletion/train/complete/03001627/fcff900ce37820983f7e27638e63d848.pcd",
+      "train_key": "03001627/fcff900ce37820983f7e27638e63d848",
+      "train_model_id": "fcff900ce37820983f7e27638e63d848",
+      "train_taxonomy_id": "03001627"
+    },
+    {
+      "gt_bytes": 580756,
+      "gt_crc32": "98a07767",
+      "gt_sha256": "82b9ad3acea7246217cf0c57a3d3373e0876ae4ce0e42f33b8ca2fc6ff76169f",
+      "holdout_matches": [
+        {
+          "archive_member": "ShapeNetCompletion/test/complete/03001627/1878633a36518ffc19fb4103277a6b93.pcd",
+          "exact_partial_train_views": [],
+          "gt_crc32": "98a07767",
+          "gt_sha256": "82b9ad3acea7246217cf0c57a3d3373e0876ae4ce0e42f33b8ca2fc6ff76169f",
+          "key": "03001627/1878633a36518ffc19fb4103277a6b93",
+          "model_id": "1878633a36518ffc19fb4103277a6b93",
+          "reason": "Byte-identical complete point cloud occurs in the official training and holdout splits.",
+          "split": "test",
+          "taxonomy_id": "03001627"
+        }
+      ],
+      "train_archive_member": "ShapeNetCompletion/train/complete/04256520/1878633a36518ffc19fb4103277a6b93.pcd",
+      "train_key": "04256520/1878633a36518ffc19fb4103277a6b93",
+      "train_model_id": "1878633a36518ffc19fb4103277a6b93",
+      "train_taxonomy_id": "04256520"
+    },
+    {
+      "gt_bytes": 581078,
+      "gt_crc32": "c811090d",
+      "gt_sha256": "ef5d4d904eba7aea4d2d9ca61c267441c7a02484e6380c858be23cfb84a2f173",
+      "holdout_matches": [
+        {
+          "archive_member": "ShapeNetCompletion/test/complete/03001627/2d1ebd7356968c0919fb4103277a6b93.pcd",
+          "exact_partial_train_views": [],
+          "gt_crc32": "c811090d",
+          "gt_sha256": "ef5d4d904eba7aea4d2d9ca61c267441c7a02484e6380c858be23cfb84a2f173",
+          "key": "03001627/2d1ebd7356968c0919fb4103277a6b93",
+          "model_id": "2d1ebd7356968c0919fb4103277a6b93",
+          "reason": "Byte-identical complete point cloud occurs in the official training and holdout splits.",
+          "split": "test",
+          "taxonomy_id": "03001627"
+        }
+      ],
+      "train_archive_member": "ShapeNetCompletion/train/complete/04256520/2d1ebd7356968c0919fb4103277a6b93.pcd",
+      "train_key": "04256520/2d1ebd7356968c0919fb4103277a6b93",
+      "train_model_id": "2d1ebd7356968c0919fb4103277a6b93",
+      "train_taxonomy_id": "04256520"
+    },
+    {
+      "gt_bytes": 575236,
+      "gt_crc32": "87ca7939",
+      "gt_sha256": "8925ee1461f88da03e978237347fb4a5fc3846729e75f43ee6f34a681c1d1e3d",
+      "holdout_matches": [
+        {
+          "archive_member": "ShapeNetCompletion/test/complete/03001627/c394dfc3c8573d1b19fb4103277a6b93.pcd",
+          "exact_partial_train_views": [],
+          "gt_crc32": "87ca7939",
+          "gt_sha256": "8925ee1461f88da03e978237347fb4a5fc3846729e75f43ee6f34a681c1d1e3d",
+          "key": "03001627/c394dfc3c8573d1b19fb4103277a6b93",
+          "model_id": "c394dfc3c8573d1b19fb4103277a6b93",
+          "reason": "Byte-identical complete point cloud occurs in the official training and holdout splits.",
+          "split": "test",
+          "taxonomy_id": "03001627"
+        }
+      ],
+      "train_archive_member": "ShapeNetCompletion/train/complete/04256520/608936a307740f5df7628281ecb18112.pcd",
+      "train_key": "04256520/608936a307740f5df7628281ecb18112",
+      "train_model_id": "608936a307740f5df7628281ecb18112",
+      "train_taxonomy_id": "04256520"
+    },
+    {
+      "gt_bytes": 572899,
+      "gt_crc32": "86ae8345",
+      "gt_sha256": "e85ae2b2fe30c5641fd6d5ee07b8f558d6fa3fe1c410af150d2bf7211de5277c",
+      "holdout_matches": [
+        {
+          "archive_member": "ShapeNetCompletion/val/complete/04379243/79fba03fadd8c00ef10b04ee8b1c6914.pcd",
+          "exact_partial_train_views": [],
+          "gt_crc32": "86ae8345",
+          "gt_sha256": "e85ae2b2fe30c5641fd6d5ee07b8f558d6fa3fe1c410af150d2bf7211de5277c",
+          "key": "04379243/79fba03fadd8c00ef10b04ee8b1c6914",
+          "model_id": "79fba03fadd8c00ef10b04ee8b1c6914",
+          "reason": "Byte-identical complete point cloud occurs in the official training and holdout splits.",
+          "split": "val",
+          "taxonomy_id": "04379243"
+        }
+      ],
+      "train_archive_member": "ShapeNetCompletion/train/complete/04256520/79fba03fadd8c00ef10b04ee8b1c6914.pcd",
+      "train_key": "04256520/79fba03fadd8c00ef10b04ee8b1c6914",
+      "train_model_id": "79fba03fadd8c00ef10b04ee8b1c6914",
+      "train_taxonomy_id": "04256520"
+    },
+    {
+      "gt_bytes": 577192,
+      "gt_crc32": "16d357d0",
+      "gt_sha256": "9a61ffe159c01f6b37b61cf6efdab1a020e5a807ea0d6f34833e4e085b61a32e",
+      "holdout_matches": [
+        {
+          "archive_member": "ShapeNetCompletion/test/complete/03001627/7d8e6b132c64d909b161f36d4e309050.pcd",
+          "exact_partial_train_views": [],
+          "gt_crc32": "16d357d0",
+          "gt_sha256": "9a61ffe159c01f6b37b61cf6efdab1a020e5a807ea0d6f34833e4e085b61a32e",
+          "key": "03001627/7d8e6b132c64d909b161f36d4e309050",
+          "model_id": "7d8e6b132c64d909b161f36d4e309050",
+          "reason": "Byte-identical complete point cloud occurs in the official training and holdout splits.",
+          "split": "test",
+          "taxonomy_id": "03001627"
+        }
+      ],
+      "train_archive_member": "ShapeNetCompletion/train/complete/04256520/7d8e6b132c64d909b161f36d4e309050.pcd",
+      "train_key": "04256520/7d8e6b132c64d909b161f36d4e309050",
+      "train_model_id": "7d8e6b132c64d909b161f36d4e309050",
+      "train_taxonomy_id": "04256520"
+    },
+    {
+      "gt_bytes": 586846,
+      "gt_crc32": "a68cd337",
+      "gt_sha256": "24aa0d6cc7978319b40da571baac210ba86245e0b20914ba6724c36f87a9d348",
+      "holdout_matches": [
+        {
+          "archive_member": "ShapeNetCompletion/test/complete/03001627/8920c0e0737409e29f2349486c570dd4.pcd",
+          "exact_partial_train_views": [],
+          "gt_crc32": "a68cd337",
+          "gt_sha256": "24aa0d6cc7978319b40da571baac210ba86245e0b20914ba6724c36f87a9d348",
+          "key": "03001627/8920c0e0737409e29f2349486c570dd4",
+          "model_id": "8920c0e0737409e29f2349486c570dd4",
+          "reason": "Byte-identical complete point cloud occurs in the official training and holdout splits.",
+          "split": "test",
+          "taxonomy_id": "03001627"
+        }
+      ],
+      "train_archive_member": "ShapeNetCompletion/train/complete/04256520/8920c0e0737409e29f2349486c570dd4.pcd",
+      "train_key": "04256520/8920c0e0737409e29f2349486c570dd4",
+      "train_model_id": "8920c0e0737409e29f2349486c570dd4",
+      "train_taxonomy_id": "04256520"
+    },
+    {
+      "gt_bytes": 563031,
+      "gt_crc32": "4735ec8b",
+      "gt_sha256": "ae8310ec82a2d98cba8cb31c916890fee6a989a8d9cb500add32ef9897ea0a11",
+      "holdout_matches": [
+        {
+          "archive_member": "ShapeNetCompletion/test/complete/04256520/8b8152865839a79719fb4103277a6b93.pcd",
+          "exact_partial_train_views": [],
+          "gt_crc32": "4735ec8b",
+          "gt_sha256": "ae8310ec82a2d98cba8cb31c916890fee6a989a8d9cb500add32ef9897ea0a11",
+          "key": "04256520/8b8152865839a79719fb4103277a6b93",
+          "model_id": "8b8152865839a79719fb4103277a6b93",
+          "reason": "Byte-identical complete point cloud occurs in the official training and holdout splits.",
+          "split": "test",
+          "taxonomy_id": "04256520"
+        }
+      ],
+      "train_archive_member": "ShapeNetCompletion/train/complete/04379243/8b8152865839a79719fb4103277a6b93.pcd",
+      "train_key": "04379243/8b8152865839a79719fb4103277a6b93",
+      "train_model_id": "8b8152865839a79719fb4103277a6b93",
+      "train_taxonomy_id": "04379243"
+    }
+  ],
+  "method": "Join ZIP complete-cloud path fingerprints by size and CRC-32 across splits and verify matching uncompressed bytes, then record SHA-256.",
+  "official_holdout_counts": {
+    "test": 1200,
+    "val": 800
+  },
+  "official_train_object_count": 28974,
+  "training_excluded_count": 14,
+  "val_test_byte_identical_complete_pairs": []
+}

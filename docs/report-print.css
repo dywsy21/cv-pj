@@ -1,0 +1,72 @@
+@page {
+  size: A4;
+  margin: 16mm 17mm 17mm;
+
+  @bottom-right {
+    content: counter(page);
+    color: #516574;
+    font: 9pt "DejaVu Sans", sans-serif;
+  }
+}
+
+body {
+  margin: 0;
+  color: #172e39;
+  font: 10pt/1.56 "Noto Serif CJK SC", "FandolSong", serif;
+  overflow-wrap: anywhere;
+}
+
+h1, h2, h3 {
+  color: #183741;
+  font-family: "FandolHei", "Noto Sans CJK SC", "Droid Sans Fallback", sans-serif;
+  line-height: 1.28;
+  break-after: avoid;
+}
+
+h1 {
+  font-size: 22pt;
+  margin: 0 0 4.5mm;
+  padding-bottom: 3mm;
+  border-bottom: 0.8pt solid #a9c8c0;
+}
+
+h2 { font-size: 15pt; margin: 5.5mm 0 2.8mm; }
+h3 { font-size: 11pt; margin: 5mm 0 2mm; }
+
+h2[id^="4-"], h2[id^="5-"], h2[id^="6-"] {
+  break-before: page;
+  margin-top: 0;
+}
+
+p { margin: 0 0 2.7mm; orphans: 2; widows: 2; }
+a { color: #00675e; text-decoration: none; }
+strong { font-weight: 700; }
+em { font-style: normal; }
+code { color: #254855; font-family: "DejaVu Sans Mono", "FandolHei", monospace; font-size: 0.87em; }
+
+table {
+  border-collapse: collapse;
+  border-bottom: 0.65pt solid #a4b7be;
+  width: 100%;
+  margin: 3mm 0 2mm;
+  font-size: 9.1pt;
+  line-height: 1.38;
+}
+
+th { text-align: left; background: #edf4f4; border-bottom: 0.65pt solid #9fb3ba; }
+th, td { padding: 1.55mm 2mm; vertical-align: middle; }
+td { border-bottom: 0.4pt solid #dde6e9; }
+tr { break-inside: avoid; }
+
+figure {
+  margin: 3mm 0 3.7mm;
+  break-inside: avoid;
+}
+
+img { max-width: 100%; height: auto; }
+figure img { display: block; width: 100%; height: auto; }
+figure:has(img[src$="training-loss.svg"]) { width: 90%; margin-left: 5%; }
+figcaption { margin-top: 1.7mm; color: #516574; font-size: 8.7pt; line-height: 1.45; }
+
+li { margin: 0 0 1.8mm; }
+ul, ol { margin: 0 0 3mm; padding-left: 6mm; }
