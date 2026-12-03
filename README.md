@@ -3,7 +3,7 @@
 从一份残缺扫描预测 **16,384 个三维点**。项目实现了 PCN 基线及局部几何门控，并训练了从已有补全出发、逐步修正点位置的条件流。最终单模型 **B17** 在 PCN 官方 1,200 件测试上取得 **CD-L1 × 1,000 = 6.017118，F@0.01 = 87.20052%**。
 
 - [课程报告 PDF](docs/report.pdf) · [在线阅读 Markdown](docs/report.md)
-- [模型架构说明](docs/pcn-model-architecture.md) · [已完成实验索引](docs/experiments.md)
+- [模型架构说明](docs/pcn-model-architecture.md) · [已完成实验索引](docs/experiments.md) · [Flow Matching 实验数据](docs/evidence/flow-matching-experiments.json)
 - [复现说明](docs/reproduction.md) · [分数、训练记录和证据索引](docs/evidence/README.md)
 
 ![残缺扫描、两种补全和完整真值的对照](docs/figures/completion-cases.png)
