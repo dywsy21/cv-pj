@@ -1,0 +1,16 @@
+__pycache__/
+.pytest_cache/
+.venv/
+
+# Local datasets, weights, caches, and full experiment archives.
+/.codex-work/
+/artifacts/
+/data/
+/outputs/
+/runs/
+/weights/
+
+# Historical working notes reference the local experiment archives above.
+/docs/flow-matching-*.md
+/docs/pcn-frontier-literature.md
+/docs/point-cloud-completion-*.md

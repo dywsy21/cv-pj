@@ -1,0 +1,50 @@
+{
+  "batch": 8,
+  "carrier": "wide E10 s17 313d403d2c601c7248e53f171405f0f9c8c704591ccf11f3ef2513674ccf087a",
+  "epochs": 2,
+  "f_temperature": 0.0016,
+  "final_step_per_arm": 1280,
+  "initialization": "both use the wide E10 floating point backbone; zero all velocity and added_velocity head tensors",
+  "objective": {
+    "backend": "triton",
+    "bridge_noise": 0.0006,
+    "coverage_mix": 0.5,
+    "cross_view_weight": 0.0,
+    "early_weight": 0.35,
+    "endpoint_weight": 2.0,
+    "f_weight": 0.75,
+    "far_band_weight": 0.0,
+    "knn_chunk": 1024,
+    "noise": 0.0,
+    "plane_mix": 0.9,
+    "precision": "bfloat16",
+    "recall_neighbor_weight": 0.25,
+    "recall_weight": 0.56,
+    "rollout_nfe": 2,
+    "smoothness": 0.014,
+    "tail_weight": 0.0,
+    "transport_target": 0.0,
+    "velocity_weight": 1.0
+  },
+  "objects": 5120,
+  "optimizer": {
+    "gradient_clip": 1.0,
+    "lr": 8.5e-05,
+    "minimum_lr": 8.5e-06,
+    "name": "AdamW",
+    "schedule": "cosine per optimizer step fixed full run",
+    "weight_decay": 0.01
+  },
+  "prepared_arm_order": [
+    "A",
+    "B"
+  ],
+  "sample_p_rng": "frozen carrier SeedSequence([17, int(raw_PCD_sha256[:16], 16)])",
+  "scope": "A and B matched training only. No official test inputs or scores.",
+  "seed": 17,
+  "training_fit_gt": "both prepared velocity labels read the same full PCN GT once. All 16,384 GT rows read by the ordinary online endpoint loss in both arms. Neither arm uses an alternate view for training supervision.",
+  "training_manifest_sha256": "cacf4f33f273b021295a0d67da194721dd4b03c29111425cf5ec894d37e5e604",
+  "training_order": "NumPy default_rng(17+epoch).permutation(fixed5120), no shuffle outside this population",
+  "training_time_bridge_seed": "17*1000003+optimizer_step_before_update",
+  "validation": "only final fixed step. Native content key parents, frozen wide E10 E4 then respective E4 residual student, identical final MLS. Positive-four-call zero gains per arm."
+}

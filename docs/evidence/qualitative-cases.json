@@ -1,0 +1,86 @@
+[
+  {
+    "archive": "artifacts/pcn-frontier/ops/current-evidence/figures/official-short-b17-cases/input",
+    "arrays": {
+      "B": "6e0ddf84ed2135af55afd32b56814eab8ad2628ee2e26e62fb3db26de575d9f6",
+      "Qstar": "f05ca3dab12e63bc07faab0c17ad9bf0d2948516823e4c89b328290390d2e849",
+      "gt": "aeaf50bcad0372c5ac8f1747c020772f54241b02a2a69b4f05692fce18e5145b",
+      "raw": "e3866dd4e465bbfd0a1c47a369095de510047978b3c70f108967888a46e344c6"
+    },
+    "group": "lower-cd",
+    "group_size": 781,
+    "scores": {
+      "B": {
+        "cd_gt_to_pred_x1000": 9.293580853311314,
+        "cd_l1_x1000": 9.629771151559261,
+        "cd_pred_to_gt_x1000": 9.965961449807208,
+        "f_at_0_01_percent": 68.19554754514789,
+        "far_recall_at_0_01": 0.4936437311298268
+      },
+      "Qstar": {
+        "cd_gt_to_pred_x1000": 9.597958638558849,
+        "cd_l1_x1000": 9.656351681523532,
+        "cd_pred_to_gt_x1000": 9.714744724488215,
+        "f_at_0_01_percent": 66.6438885961657,
+        "far_recall_at_0_01": 0.4675035754012395
+      }
+    },
+    "token": "test/04256520/2a07656f030d682536c2acd70c777ff0/00"
+  },
+  {
+    "archive": "artifacts/pcn-frontier/ops/current-evidence/figures/official-short-b17-cases/input",
+    "arrays": {
+      "B": "9556142d1c899a5dc787f8654ed6a9951453510be310d66f0f591108ee584a25",
+      "Qstar": "fe9073257c73362a1f369b8bc726cf58d0f84b61d187a23a9db94bb7e6c8ac13",
+      "gt": "2a86344abd20da93666d02188c303cea3aac36c87c9d47a961118782a9f3b32e",
+      "raw": "429b91ed8414a42beda5a0db195ffbfd3b6b7595cf121de13fccc155586b9411"
+    },
+    "group": "higher-cd",
+    "group_size": 408,
+    "scores": {
+      "B": {
+        "cd_gt_to_pred_x1000": 7.145968827653535,
+        "cd_l1_x1000": 7.383747224627907,
+        "cd_pred_to_gt_x1000": 7.621525621602279,
+        "f_at_0_01_percent": 80.56557439355076,
+        "far_recall_at_0_01": 0.6915029640822968
+      },
+      "Qstar": {
+        "cd_gt_to_pred_x1000": 7.14182285838359,
+        "cd_l1_x1000": 7.363971034865474,
+        "cd_pred_to_gt_x1000": 7.586119211347358,
+        "f_at_0_01_percent": 80.3266480520948,
+        "far_recall_at_0_01": 0.6798791119376961
+      }
+    },
+    "token": "test/02958343/88a476c48a4cb5e72d0c578824da8af5/00"
+  },
+  {
+    "archive": "artifacts/pcn-frontier/ops/current-evidence/independent-geoq-short-warp-study/figures/input",
+    "arrays": {
+      "B": "5534cca2d710d4be2c6399d6fbf9348f087c4ef1f585d921b141ab40c3c5de8e",
+      "Qstar": "ccb05f94fa4144feef30358dad4afd712d6a0e06140edfc2c61badfccdc933d6",
+      "gt": "903f4ea474b7de3ef9692e91b4a2e8a73b9154371ed698c90b784041f57cf99a",
+      "raw": "23027baad1907c651fb6262ea11460825ac17b931a93255a225099c3bde5b143"
+    },
+    "group": "regressed",
+    "group_size": 144,
+    "scores": {
+      "B": {
+        "cd_gt_to_pred_x1000": 7.156029855585154,
+        "cd_l1_x1000": 8.452276787457935,
+        "cd_pred_to_gt_x1000": 9.748523719330716,
+        "f_at_0_01_percent": 51.4969759581009,
+        "far_recall_at_0_01": 0.1975806451612903
+      },
+      "Qstar": {
+        "cd_gt_to_pred_x1000": 7.101031293163787,
+        "cd_l1_x1000": 8.416489949922626,
+        "cd_pred_to_gt_x1000": 9.731948606681465,
+        "f_at_0_01_percent": 52.196474852899975,
+        "far_recall_at_0_01": 0.19941348973607037
+      }
+    },
+    "token": "val/03636649/1e5e1ff56c27c0d2adc5f5aafedb1c38/00"
+  }
+]

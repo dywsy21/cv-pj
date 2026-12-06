@@ -1,0 +1,240 @@
+{
+  "notation": "SHA256 of lexicographically sorted decoded 16384x3 contiguous little-endian FP32 rows with signed zero normalized; pcd_sha256 is the untouched archive member.",
+  "official_split_sha256": "ead83212d420fcee5fc461603e76bb88131f3faadeb6132e8657cfa04386c9d2",
+  "checked_counts": {
+    "train": 28974,
+    "val": 800,
+    "test": 1200
+  },
+  "internal_duplicated_coordinate_hashes": {
+    "train": 136,
+    "val": 3,
+    "test": 0
+  },
+  "cross_split": {
+    "train/val": {
+      "unique_coordinate_hashes": 3,
+      "matches": [
+        {
+          "train": [
+            {
+              "key": "03001627/7b405c1d6d2dbea9f91663a74ccd2338",
+              "pcd_sha256": "f1a2c2c8d7e365b826ce2c314394cf132f34cd921dd8593280726badacfcfd5c"
+            }
+          ],
+          "val": [
+            {
+              "key": "04256520/7b405c1d6d2dbea9f91663a74ccd2338",
+              "pcd_sha256": "f1a2c2c8d7e365b826ce2c314394cf132f34cd921dd8593280726badacfcfd5c"
+            }
+          ],
+          "coordinates_sha256": "0da2e9158ff710c7576a9ffec51671cb7bae311fa85ccad88f2b393d3ee0d869"
+        },
+        {
+          "train": [
+            {
+              "key": "04256520/79fba03fadd8c00ef10b04ee8b1c6914",
+              "pcd_sha256": "e85ae2b2fe30c5641fd6d5ee07b8f558d6fa3fe1c410af150d2bf7211de5277c"
+            }
+          ],
+          "val": [
+            {
+              "key": "04379243/79fba03fadd8c00ef10b04ee8b1c6914",
+              "pcd_sha256": "e85ae2b2fe30c5641fd6d5ee07b8f558d6fa3fe1c410af150d2bf7211de5277c"
+            }
+          ],
+          "coordinates_sha256": "87c7994890a4673d14192b2b5d353d727f39333696cadd3e5db9caaca498b490"
+        },
+        {
+          "train": [
+            {
+              "key": "03001627/2314a3400230f50d14038d588fd1342f",
+              "pcd_sha256": "061bcbcf757d287a4ec8eec48c1f5093db50502fa4b9cea2ea231c72a7e45f68"
+            }
+          ],
+          "val": [
+            {
+              "key": "04256520/2314a3400230f50d14038d588fd1342f",
+              "pcd_sha256": "061bcbcf757d287a4ec8eec48c1f5093db50502fa4b9cea2ea231c72a7e45f68"
+            }
+          ],
+          "coordinates_sha256": "c9e1dc7724c6c431f8280d0c7ed062987fe74912b247cffe0e66f82a564065a7"
+        }
+      ]
+    },
+    "train/test": {
+      "unique_coordinate_hashes": 11,
+      "matches": [
+        {
+          "train": [
+            {
+              "key": "04256520/8920c0e0737409e29f2349486c570dd4",
+              "pcd_sha256": "24aa0d6cc7978319b40da571baac210ba86245e0b20914ba6724c36f87a9d348"
+            }
+          ],
+          "test": [
+            {
+              "key": "03001627/8920c0e0737409e29f2349486c570dd4",
+              "pcd_sha256": "24aa0d6cc7978319b40da571baac210ba86245e0b20914ba6724c36f87a9d348"
+            }
+          ],
+          "coordinates_sha256": "076dd77791a6b00785a5cd60a9b3e850978f411e7bd6f2fb2ec68e71830bdc45"
+        },
+        {
+          "train": [
+            {
+              "key": "03001627/3230b6c7f396afff19fb4103277a6b93",
+              "pcd_sha256": "64b2cb5d4c87a9c03b449937b9582881d79133cdf4f0da51b8cb960bee21edb4"
+            }
+          ],
+          "test": [
+            {
+              "key": "04256520/3230b6c7f396afff19fb4103277a6b93",
+              "pcd_sha256": "64b2cb5d4c87a9c03b449937b9582881d79133cdf4f0da51b8cb960bee21edb4"
+            }
+          ],
+          "coordinates_sha256": "169bd227665cf55a594e16f87b9b785c0058751f4b12189d68194284277715d4"
+        },
+        {
+          "train": [
+            {
+              "key": "04256520/1878633a36518ffc19fb4103277a6b93",
+              "pcd_sha256": "82b9ad3acea7246217cf0c57a3d3373e0876ae4ce0e42f33b8ca2fc6ff76169f"
+            }
+          ],
+          "test": [
+            {
+              "key": "03001627/1878633a36518ffc19fb4103277a6b93",
+              "pcd_sha256": "82b9ad3acea7246217cf0c57a3d3373e0876ae4ce0e42f33b8ca2fc6ff76169f"
+            }
+          ],
+          "coordinates_sha256": "225d2a9650f3e31d2632aac6b9d49a45d0ba141e42b1179c76dd35c0f4ed967c"
+        },
+        {
+          "train": [
+            {
+              "key": "03001627/4e664dae1bafe49f19fb4103277a6b93",
+              "pcd_sha256": "f513fd83291e07b1f9eebbf7c9fdef6ff3a2f5f56507219f8c550e538c86cfd7"
+            }
+          ],
+          "test": [
+            {
+              "key": "04256520/4e664dae1bafe49f19fb4103277a6b93",
+              "pcd_sha256": "f513fd83291e07b1f9eebbf7c9fdef6ff3a2f5f56507219f8c550e538c86cfd7"
+            }
+          ],
+          "coordinates_sha256": "9b8d002c4267b4c7a8374ed861cc689e94597113588e21cfe8d041cc13846b77"
+        },
+        {
+          "train": [
+            {
+              "key": "04256520/2d1ebd7356968c0919fb4103277a6b93",
+              "pcd_sha256": "ef5d4d904eba7aea4d2d9ca61c267441c7a02484e6380c858be23cfb84a2f173"
+            }
+          ],
+          "test": [
+            {
+              "key": "03001627/2d1ebd7356968c0919fb4103277a6b93",
+              "pcd_sha256": "ef5d4d904eba7aea4d2d9ca61c267441c7a02484e6380c858be23cfb84a2f173"
+            }
+          ],
+          "coordinates_sha256": "b0a9c12ac3cf72d6e4e0065fde10d195421e2efc4908ac8328a106e4da5a5427"
+        },
+        {
+          "train": [
+            {
+              "key": "03001627/aa7489c9c7cd0c1dc3a1be62b60323a7",
+              "pcd_sha256": "00d9f980121a4ac42cc4818ca65b905afcef5cda4cdc881100c31f380200c1f6"
+            }
+          ],
+          "test": [
+            {
+              "key": "04256520/aa7489c9c7cd0c1dc3a1be62b60323a7",
+              "pcd_sha256": "00d9f980121a4ac42cc4818ca65b905afcef5cda4cdc881100c31f380200c1f6"
+            }
+          ],
+          "coordinates_sha256": "c01d478629666cac82b6277b30c63c0a4f4fc158da9cf7b123aae91aeea7eeba"
+        },
+        {
+          "train": [
+            {
+              "key": "04379243/8b8152865839a79719fb4103277a6b93",
+              "pcd_sha256": "ae8310ec82a2d98cba8cb31c916890fee6a989a8d9cb500add32ef9897ea0a11"
+            }
+          ],
+          "test": [
+            {
+              "key": "04256520/8b8152865839a79719fb4103277a6b93",
+              "pcd_sha256": "ae8310ec82a2d98cba8cb31c916890fee6a989a8d9cb500add32ef9897ea0a11"
+            }
+          ],
+          "coordinates_sha256": "cb23792fee58ac264edbdd1fa030681f2ced10d0bbdca490e577bcfcc1e609b4"
+        },
+        {
+          "train": [
+            {
+              "key": "03001627/fcff900ce37820983f7e27638e63d848",
+              "pcd_sha256": "3270d5d5bca8d277acf064dacc14f1d046b93ebd85036b2731b1862d478da734"
+            }
+          ],
+          "test": [
+            {
+              "key": "04256520/fcff900ce37820983f7e27638e63d848",
+              "pcd_sha256": "3270d5d5bca8d277acf064dacc14f1d046b93ebd85036b2731b1862d478da734"
+            }
+          ],
+          "coordinates_sha256": "cf2c083f366d556a52e37b4be6a205e0caf468e4430502b841a1c458b94653c4"
+        },
+        {
+          "train": [
+            {
+              "key": "04256520/7d8e6b132c64d909b161f36d4e309050",
+              "pcd_sha256": "9a61ffe159c01f6b37b61cf6efdab1a020e5a807ea0d6f34833e4e085b61a32e"
+            }
+          ],
+          "test": [
+            {
+              "key": "03001627/7d8e6b132c64d909b161f36d4e309050",
+              "pcd_sha256": "9a61ffe159c01f6b37b61cf6efdab1a020e5a807ea0d6f34833e4e085b61a32e"
+            }
+          ],
+          "coordinates_sha256": "d43db6fe08754e95f4d51d8b8eeee7ac8cb360c81eb37a4b4bc02e45e41226bb"
+        },
+        {
+          "train": [
+            {
+              "key": "03001627/2b69e899da0c15cfb40f0ac0fb9a650d",
+              "pcd_sha256": "2b2cd7569bc39bc9072abee7033f909d55fad397613f630beebb8c71a5ca9d6a"
+            }
+          ],
+          "test": [
+            {
+              "key": "04256520/2b69e899da0c15cfb40f0ac0fb9a650d",
+              "pcd_sha256": "2b2cd7569bc39bc9072abee7033f909d55fad397613f630beebb8c71a5ca9d6a"
+            }
+          ],
+          "coordinates_sha256": "f63e2efc3168b36796c220f06c0ce4dd18d8f681a40bb02bf313ffbdf4e01d27"
+        },
+        {
+          "train": [
+            {
+              "key": "04256520/608936a307740f5df7628281ecb18112",
+              "pcd_sha256": "8925ee1461f88da03e978237347fb4a5fc3846729e75f43ee6f34a681c1d1e3d"
+            }
+          ],
+          "test": [
+            {
+              "key": "03001627/c394dfc3c8573d1b19fb4103277a6b93",
+              "pcd_sha256": "8925ee1461f88da03e978237347fb4a5fc3846729e75f43ee6f34a681c1d1e3d"
+            }
+          ],
+          "coordinates_sha256": "f7175dd9ee41a68167fde26ab979961820380a9891fed22935d1ea243d83d038"
+        }
+      ]
+    },
+    "val/test": {
+      "unique_coordinate_hashes": 0,
+      "matches": []
+    }
+  }
+}
