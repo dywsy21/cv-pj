@@ -1,0 +1,47 @@
+{
+  "source": "fj/new_branch",
+  "commit": "51b5bfb46cea9563640a9758b16cc102df08ef57",
+  "entry_point": "source/train.py",
+  "dataset": {
+    "name": "PCN",
+    "split_sha256": "ead83212d420fcee5fc461603e76bb88131f3faadeb6132e8657cfa04386c9d2",
+    "official_train_objects": 28974,
+    "removed_exact_holdout_duplicates": 14,
+    "trained_objects": 28960,
+    "flow_training_views": [0, 1, 2, 3, 4, 5, 6, 7],
+    "validation_objects": 800,
+    "test_objects": 1200,
+    "holdout_view": 0
+  },
+  "flow": {
+    "condition_encoder": "pointr",
+    "condition_tokens": 128,
+    "condition_neighbors": 16,
+    "seed": 42,
+    "epochs": 8,
+    "batch_size": 16,
+    "learning_rate": 0.0001,
+    "noise": "Unit Gaussian, exact OT caches from two independent draws per object, seeds 42 and 43",
+    "matching": "Exact per-object assignment by squared Euclidean distance",
+    "target_points": 2048
+  },
+  "folding": {
+    "seed": 42,
+    "pretrain_epochs": 4,
+    "pretrain_learning_rate": 0.0001,
+    "adapt_epochs": 6,
+    "adapt_learning_rate": 0.00005,
+    "batch_size": 16,
+    "adapt_inputs": "One cached Flow prediction per training object, with a deterministic view drawn from all eight views.",
+    "loss": "CD-L1 against the complete ground truth",
+    "output_points": 16384
+  },
+  "evaluation": {
+    "steps": 20,
+    "noise_seed": 42001,
+    "checkpoint_choice": "Lowest CD-L1 on a fixed validation set of 96 objects, 12 per class.",
+    "scoring": "Eight-class macro average of CD-L1 x 1000 and F-score at 0.01 Euclidean distance.",
+    "network_precision": "BF16",
+    "coordinate_precision": "FP32"
+  }
+}

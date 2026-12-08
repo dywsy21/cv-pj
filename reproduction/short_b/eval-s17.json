@@ -1,0 +1,130 @@
+{
+  "asset": "b17-s17-weights.tar.gz",
+  "weights": {
+    "E10": {
+      "path": "weights/e10-s17.pt",
+      "sha256": "313d403d2c601c7248e53f171405f0f9c8c704591ccf11f3ef2513674ccf087a",
+      "step": 36200
+    },
+    "A": {
+      "path": "weights/short-a-s17.pt",
+      "sha256": "b3a91076075d8b31ebf9493e10456eae3f4e0bb240cb5ed2e667078b5a9473db",
+      "step": 1280
+    },
+    "B": {
+      "path": "weights/short-b-s17.pt",
+      "sha256": "cc9d246c3276704c4ccd66e6644da6e863077fe5680153dc0a66cbd54a4b3337",
+      "step": 1280
+    }
+  },
+  "evaluation": {
+    "split": "test",
+    "view": 0,
+    "official_objects": 1200,
+    "strict_objects": 1189,
+    "f_radius": 0.01,
+    "split_sha256": "ead83212d420fcee5fc461603e76bb88131f3faadeb6132e8657cfa04386c9d2",
+    "overlap_sha256": "dcd26ad58da58a374c870a536d67f9e1e2ecdc97c0b049dfd755a8254cc5369e",
+    "selection_lock_sha256": "ad296db8f1a2d437e9291329e54458d97ad6a6b2965b5a138f1a4a723757d18d",
+    "raw_inputs_gt_sha256": "4a13d3a203b248b1bc81fd61c75c7305f21578a523a7a3cb01a6767054e148ea"
+  },
+  "inference": {
+    "condition_order": [
+      "q",
+      "symm",
+      "x",
+      "z",
+      "xz",
+      "simba"
+    ],
+    "input_key": "deployment/raw-pcd-sha256",
+    "sampling_seed": 17,
+    "solver": "euler",
+    "e10_steps": 4,
+    "short_steps": 4,
+    "mls_steps": 3,
+    "precision": "bfloat16",
+    "knn_backend": "triton",
+    "knn_chunk": 1024,
+    "native_cuda": {
+      "gpu": "NVIDIA RTX 5880 Ada Generation",
+      "torch": "2.15.0+cu132"
+    },
+    "carrier_profile_sha256": "abe3b893e90c3eb59e75bc454611e215dc11fa4d6b5a670fc1c25fdf882055e6",
+    "provider_profile_sha256": "8af71cebe4006bb403eb6a070c73f9e6e23540de5a8540d9d3a7ee0f826801f5",
+    "source_hashes": {
+      "field_sha256": "82d1d3de635cb5e62aed8fb496839f6fd9acfaf6e47af488cc10d27d9b6c5e14",
+      "geometry_sha256": "6006c5210b725eac64ee92d3cb029bc876e0190eb67e7c05f599757c39b85043",
+      "integrator_sha256": "7142dc7699e37b68dd230bcb844a9f53a758f76651c9d6c5fe7b8089c8a22ee9",
+      "provider_composer_sha256": "0e9f4c89059b0c3c9ab3921de98f72b30ebaff2d46106d3617b4a78146048415",
+      "sampling_sha256": "669262748b8ea3808134b8b067cdfbfef49d3b7b99badeda64ceebf8a684ab53"
+    }
+  },
+  "roles": {
+    "Qstar": {
+      "short_gain": 0,
+      "prediction_sha256": "b1047a642522deb30246f133a6cc6c5f86cca21e170b0f99ae368be4d2297315",
+      "producer_sha256": "17894189f9251e1cfa8449698a293ebacba7b915ff0868edd9d3e81b7e2395ef",
+      "official": {
+        "cd_l1_x1000": 6.031366930726609,
+        "f_at_0_01_percent": 87.01657384529821
+      },
+      "strict": {
+        "cd_l1_x1000": 6.018858984184171,
+        "f_at_0_01_percent": 87.09150948063905
+      }
+    },
+    "A": {
+      "short_gain": 1,
+      "prediction_sha256": "59467e7f4f9079643a183fc9b8278e61c2b728c9952c705158688b6c6bcb48c7",
+      "producer_sha256": "8d6cda25cf140d33e8febdcca5378b1247f675839742cbca89a189a85e00c799",
+      "official": {
+        "cd_l1_x1000": 6.021010201935434,
+        "f_at_0_01_percent": 87.20005183678134
+      },
+      "strict": {
+        "cd_l1_x1000": 6.008763749069671,
+        "f_at_0_01_percent": 87.27581853154234
+      }
+    },
+    "B": {
+      "short_gain": 1,
+      "prediction_sha256": "81bbbe509adede66ba38f88a775c5e1377b3cfbe68000e8a5a54dd985753ca0b",
+      "producer_sha256": "851304fbdf543666c0662b54625a7259d936486a25a18109957de10008f56672",
+      "official": {
+        "cd_l1_x1000": 6.017118304445602,
+        "f_at_0_01_percent": 87.20051887755726
+      },
+      "strict": {
+        "cd_l1_x1000": 6.004824813023534,
+        "f_at_0_01_percent": 87.2758138280149
+      }
+    },
+    "A-off": {
+      "short_gain": 0,
+      "prediction_sha256": "b1047a642522deb30246f133a6cc6c5f86cca21e170b0f99ae368be4d2297315",
+      "producer_sha256": "9b020d6f0cf0f49bd7f2b915252cb2c7870c8c93844dc867e6ec6716ef39231e",
+      "official": {
+        "cd_l1_x1000": 6.031366930726609,
+        "f_at_0_01_percent": 87.01657384529821
+      },
+      "strict": {
+        "cd_l1_x1000": 6.018858984184171,
+        "f_at_0_01_percent": 87.09150948063905
+      }
+    },
+    "B-off": {
+      "short_gain": 0,
+      "prediction_sha256": "b1047a642522deb30246f133a6cc6c5f86cca21e170b0f99ae368be4d2297315",
+      "producer_sha256": "dce73c771b7f66eaa2bd6aeeabb9405c8ae3b847e3c6a1f5a8344af0adeef5b3",
+      "official": {
+        "cd_l1_x1000": 6.031366930726609,
+        "f_at_0_01_percent": 87.01657384529821
+      },
+      "strict": {
+        "cd_l1_x1000": 6.018858984184171,
+        "f_at_0_01_percent": 87.09150948063905
+      }
+    }
+  }
+}

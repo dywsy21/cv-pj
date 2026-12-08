@@ -29,6 +29,10 @@
 
 [三轨正式分数](evidence/test-summary.csv) · [短程配对差](evidence/test-short-s17-paired.json) · [清洁自训验证](evidence/validation-clean-selected.csv)
 
+## 从噪声生成粗点云并用 Folding 细化
+
+`96eb5dc` 在 5,120 个 PCN 训练物体上得到 24.5846／30.66%。`51b5bfb` 使用 PoinTr 风格条件编码器，在 28,960 个训练物体上运行，细化后在同一批 1,200 个测试物体上得到 16.4991／42.47%。两次训练都保留了粗点、真值预训练细化和粗预测微调三组分数。[权重与消融命令](ablation.md#flow-与-folding) · [训练记录和逐件分数](evidence/fj-flow)
+
 ## 后续开发验证与训练内诊断
 
 | 假设 | 已完成的比较与观察 |

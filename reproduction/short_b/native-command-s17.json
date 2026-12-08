@@ -1,0 +1,17 @@
+{
+  "python": "/home/behavior/vla-experiments/platform/.venv/bin/python",
+  "worker": "/home/behavior/pcn-cv-pj-20261125/frontier-20261126.SR7SLnoa/ops/formal-short-warp-s17-v1/runtime/short_native_worker.py",
+  "profile": "/home/behavior/pcn-cv-pj-20261125/frontier-20261126.SR7SLnoa/ops/formal-short-warp-s17-v1/runtime/native-profile.json",
+  "environment": {
+    "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+    "CUDA_DEVICE_ORDER": "PCI_BUS_ID",
+    "CUDA_VISIBLE_DEVICES": "GPU-a8e2ade1-10ff-1d4a-303e-1b195183b2e5",
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONPATH": "/home/behavior/pcn-cv-pj-20261125/frontier-20261126.SR7SLnoa/ops/wide-e10-native-s17.RKHLlOJF/source:/home/behavior/pcn-cv-pj-20261125/frontier-20261126.SR7SLnoa/flow/source-v15:/home/behavior/pcn-cv-pj-20261125/frontier-20261126.SR7SLnoa/backbone/spatial-field-fm/joint6:/home/behavior/pcn-cv-pj-20261125/frontier-20261126.SR7SLnoa/selector/native:/home/behavior/pcn-cv-pj-20261125/frontier-20261126.SR7SLnoa/candidates:/home/behavior/pcn-cv-pj-20261125/frontier-20261126.SR7SLnoa/candidates/deps:/home/behavior/pcn-cv-pj-20261125/frontier-20261126.SR7SLnoa/ops/source:/home/behavior/pcn-cv-pj-20261125/frontier-20261126.SR7SLnoa/backbone/mls",
+    "TRITON_CACHE_DIR": "/home/behavior/pcn-cv-pj-20261125/frontier-20261126.SR7SLnoa/ops/formal-short-warp-s17-v1/runtime/triton-cache",
+    "TRITON_DEFAULT_FP_FUSION": "0"
+  }
+}

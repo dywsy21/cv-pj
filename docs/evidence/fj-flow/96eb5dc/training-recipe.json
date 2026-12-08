@@ -1,0 +1,56 @@
+{
+  "source": "fj/new_branch",
+  "commit": "96eb5dc73ba43cca544fd4d5dcb79c688ad632bf",
+  "training_host": "ubuntu",
+  "assignment_host": "eval",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "runtime": {
+    "python": "3.12.3",
+    "pytorch": "2.8.0+cu128",
+    "triton": "3.4.0",
+    "scipy_for_scores": "1.16.3",
+    "scipy_for_assignment": "1.10.1"
+  },
+  "data": {
+    "dataset": "PCN",
+    "split_sha256": "ead83212d420fcee5fc461603e76bb88131f3faadeb6132e8657cfa04386c9d2",
+    "views_per_object": 1,
+    "view": "00",
+    "training_objects": 5120,
+    "training_objects_per_category": 640,
+    "validation_objects": 800,
+    "test_objects": 1200,
+    "selection_seed": 42,
+    "overlap_handling": "Apply the preserved byte-identical GT audit's training exclusions before selection."
+  },
+  "flow": {
+    "hidden_width": 256,
+    "depth": 6,
+    "coarse_points": 2048,
+    "condition_points": 256,
+    "batch_size": 8,
+    "epochs": 14,
+    "lr": 0.0001,
+    "seed": 42,
+    "ot": "Exact per-object minimum-cost assignment to FPS GT with squared Euclidean cost.",
+    "noise": "Unit Gaussian. Epochs 1–4 used the seed-42 assignment bank; subsequent epochs alternated seed-42 and seed-43 banks. Flow times were resampled each update."
+  },
+  "folding": {
+    "grid": [2, 4],
+    "final_points": 16384,
+    "gt_pretrain_epochs": 4,
+    "adapt_epochs": 6,
+    "batch_size": 8,
+    "gt_pretrain_lr": 0.0001,
+    "adapt_lr": 0.00005,
+    "adapt_input": "Cached actual outputs of the selected flow checkpoint."
+  },
+  "evaluation": {
+    "heun_steps": 20,
+    "velocity_network_evaluations": 40,
+    "sampler_seed": 42001,
+    "checkpoint_selection": "Lowest eight-category macro CD on 96 fixed strict validation shapes.",
+    "metrics": "CD-L1 x 1000 and F-score in percent, nearest-neighbor radius strictly less than 0.01.",
+    "precision": "BF16 network operations, FP32 coordinates and training metrics, FP64 nearest distances in final evaluation."
+  }
+}

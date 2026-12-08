@@ -1,5 +1,7 @@
 # 复现报告、训练与推断
 
+已有权重和评测配置按基础 PCN、B17 短程消融和 Flow/Folding 三组提供。[下载和评测命令](ablation.md)
+
 ## 核对成绩与绘图
 
 从仓库根目录执行以下命令。重绘需要 Python 3.11 或以上、NumPy、SciPy、Matplotlib 和 `FandolHei` 或 `Noto Sans CJK SC` 等中文字体。训练曲线、八类成绩和逐件配对结果均输出为 SVG。
@@ -75,4 +77,4 @@ ssh eval
 
 `completion.npy` 是原扫描坐标系内的 `float32` 数组，形状为 `(16384, 3)`。`receipt.json` 记录输入、模型权重和输出指纹。12 月 2 日在空缓存条件下复跑一份 963 点的训练扫描，八次速度求值和三步 MLS 后的数组与同卡旧收据逐位相同。[模型、配准及部署源码](../reproduction/short_b/README.md) · [原运行收据指纹](evidence/source-sha256.json)
 
-在另一台机器复现 B17 需要已固定的 Hyper-PCN、SymmCompletion、CRA-PCN、Simba 运行时与权重，以及几何选择器、E10、B 的配置和权重。工程源码快照与模型 SHA-256 见 B17 目录。Git 仓库提供按逐件分数复算的完整路径，原生权重和整套推断运行时由实验环境提供。[冻结源码及训练配方](../reproduction/short_b/README.md)
+在另一台机器复现 B17 需要已固定的 Hyper-PCN、SymmCompletion、CRA-PCN、Simba 运行时与权重，以及几何选择器、E10、短程模型的配置和权重。Release 提供本项目的 E10 和短程 A/B 权重。原生提供器及 CUDA 扩展由固定评测环境提供。[冻结源码及训练配方](../reproduction/short_b/README.md) · [评测配置](../reproduction/short_b/eval-s17.json)

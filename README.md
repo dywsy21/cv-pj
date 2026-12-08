@@ -5,6 +5,7 @@
 - [课程报告 PDF](docs/report.pdf) · [在线阅读 Markdown](docs/report.md)
 - [模型架构说明](docs/pcn-model-architecture.md) · [已完成实验索引](docs/experiments.md) · [Flow Matching 实验数据](docs/evidence/flow-matching-experiments.json)
 - [复现说明](docs/reproduction.md) · [分数、训练记录和证据索引](docs/evidence/README.md)
+- [消融复现、权重和评测配置](docs/ablation.md)
 
 ![残缺扫描、B17 补全和完整真值的对照](docs/figures/completion-cases.png)
 
@@ -23,4 +24,4 @@ python3 scripts/verify_course_scores.py
 | [`pcn_frontier/`](pcn_frontier/) | 几何融合、正式评估、缓存与发布工具 |
 | [`reproduction/short_b/`](reproduction/short_b/) | B17 的模型、训练标签、MLS 与正式单扫描入口的源码快照 |
 
-仓库保留报告、图表、源码和用于复核的分数。数据集、权重、完整运行缓存和早期工作笔记保存在实验工作区。B17 单扫描推断可以在已安装权重和原生算子的评测机上运行。[数据与运行方式](docs/reproduction.md)
+GitHub Release 提供基础 PCN 的 A/B/C 权重、B17 的 E10 和短程 A/B 权重，以及两次 Flow/Folding 训练的权重。评测入口和每件物体的分数随仓库提供。B17 的原生推断使用已部署六路候选和 CUDA 扩展的评测环境。[消融复现](docs/ablation.md) · [模型权重 Release](https://github.com/dywsy21/cv-pj/releases/tag/pcn-ablation-2026-12-08)

@@ -1,0 +1,31 @@
+{
+  "source_commit": "51b5bfb46cea9563640a9758b16cc102df08ef57",
+  "layout": "full",
+  "asset": "fj-flow-v2-full.tar.gz",
+  "split_sha256": "ead83212d420fcee5fc461603e76bb88131f3faadeb6132e8657cfa04386c9d2",
+  "overlap_sha256": "dcd26ad58da58a374c870a536d67f9e1e2ecdc97c0b049dfd755a8254cc5369e",
+  "evaluation": {
+    "seed": 42001,
+    "heun_steps": 20,
+    "batch_size": 8,
+    "precision": "bfloat16",
+    "view": 0,
+    "f_radius": 0.01,
+    "test_objects": 1200,
+    "validation_objects": 800
+  },
+  "weights": {
+    "coarse": {
+      "path": "weights/flow.pt",
+      "sha256": "f8d001794fef84cea5057eb1fec69c4e82180b5e0156bb0be7a161d6c82c4d3a"
+    },
+    "gt-pretrained": {
+      "path": "weights/folding-gt.pt",
+      "sha256": "e6359b835a158f63ced13bb24e711fd90543442b5a03ae6cab319107a2127b43"
+    },
+    "adapted": {
+      "path": "weights/folding-adapted.pt",
+      "sha256": "39387b26caaa0f36eb364ec5bdfd0a5659e48ed2976d3c7397e502af9bfaa561"
+    }
+  }
+}
