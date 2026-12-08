@@ -5,6 +5,7 @@
 - [课程报告 PDF](docs/report.pdf) · [在线阅读 Markdown](docs/report.md)
 - [模型架构说明](docs/pcn-model-architecture.md) · [已完成实验索引](docs/experiments.md) · [Flow Matching 实验数据](docs/evidence/flow-matching-experiments.json)
 - [复现说明](docs/reproduction.md) · [分数、训练记录和证据索引](docs/evidence/README.md)
+- [简化版 · Hyper-PCN + 单源 E10](docs/simple-completion.md) 提供冻结主干、训练空间修正网络和单扫描预测的入口。
 
 ![残缺扫描、B17 补全和完整真值的对照](docs/figures/completion-cases.png)
 
