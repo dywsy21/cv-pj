@@ -1,0 +1,97 @@
+{
+  "archive": "ShapeNetCompletion.zip",
+  "archive_bytes": 10572902792,
+  "archive_sha256": "3e2d6df7d5bbf2c556005f2040b9f57d525942890a8eded62d387b6bd0c7b8c3",
+  "counts_by_split_kind_taxonomy": {
+    "test/complete/02691156": 150,
+    "test/complete/02933112": 150,
+    "test/complete/02958343": 150,
+    "test/complete/03001627": 150,
+    "test/complete/03636649": 150,
+    "test/complete/04256520": 150,
+    "test/complete/04379243": 150,
+    "test/complete/04530566": 150,
+    "test/partial/02691156": 150,
+    "test/partial/02933112": 150,
+    "test/partial/02958343": 150,
+    "test/partial/03001627": 150,
+    "test/partial/03636649": 150,
+    "test/partial/04256520": 150,
+    "test/partial/04379243": 150,
+    "test/partial/04530566": 150,
+    "train/complete/02691156": 3795,
+    "train/complete/02933112": 1322,
+    "train/complete/02958343": 5677,
+    "train/complete/03001627": 5750,
+    "train/complete/03636649": 2068,
+    "train/complete/04256520": 2923,
+    "train/complete/04379243": 5750,
+    "train/complete/04530566": 1689,
+    "train/partial/02691156": 30360,
+    "train/partial/02933112": 10576,
+    "train/partial/02958343": 45416,
+    "train/partial/03001627": 46000,
+    "train/partial/03636649": 16544,
+    "train/partial/04256520": 23384,
+    "train/partial/04379243": 46000,
+    "train/partial/04530566": 13512,
+    "val/complete/02691156": 100,
+    "val/complete/02933112": 100,
+    "val/complete/02958343": 100,
+    "val/complete/03001627": 100,
+    "val/complete/03636649": 100,
+    "val/complete/04256520": 100,
+    "val/complete/04379243": 100,
+    "val/complete/04530566": 100,
+    "val/partial/02691156": 100,
+    "val/partial/02933112": 100,
+    "val/partial/02958343": 100,
+    "val/partial/03001627": 100,
+    "val/partial/03636649": 100,
+    "val/partial/04256520": 100,
+    "val/partial/04379243": 100,
+    "val/partial/04530566": 100
+  },
+  "encoding": {
+    "ascii": 264766
+  },
+  "extra_files": 0,
+  "manifest_sha256": "ead83212d420fcee5fc461603e76bb88131f3faadeb6132e8657cfa04386c9d2",
+  "missing_files": 0,
+  "non_finite_files": 0,
+  "partial_below_2048_by_split": {
+    "test": 1200,
+    "train": 231732,
+    "val": 800
+  },
+  "pcd_bytes": 26501237823,
+  "pcd_files": 264766,
+  "point_counts": {
+    "test/complete": {
+      "max": 16384,
+      "min": 16384
+    },
+    "test/partial": {
+      "max": 2043,
+      "min": 376
+    },
+    "train/complete": {
+      "max": 16384,
+      "min": 16384
+    },
+    "train/partial": {
+      "max": 2048,
+      "min": 13
+    },
+    "val/complete": {
+      "max": 16384,
+      "min": 16384
+    },
+    "val/partial": {
+      "max": 2040,
+      "min": 251
+    }
+  },
+  "source": "https://github.com/nizhf/REVNET#pcn",
+  "validation": "All ZIP member sizes and CRCs, PCD XYZ float32 encoding, point count and finite values checked."
+}

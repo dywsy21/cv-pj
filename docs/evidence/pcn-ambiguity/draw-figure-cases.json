@@ -1,0 +1,42 @@
+{
+  "selection": "Rank models and objects by mean far-region >0.02 disagreement, then mean pair CD and token. Select the maximum and the median-ranked object for that model. Mark the pair of its draws with the greatest far-region >0.02 disagreement with pair CD breaking ties. Show all eight draws for the maximum and the marked pair plus the earliest remaining draw for the median.",
+  "examples": [
+    {
+      "figure": "pcn-ambiguity-draw-example-1.png",
+      "role": "median",
+      "token": "test/03001627/1878633a36518ffc19fb4103277a6b93/00",
+      "selected_by_model": "simba",
+      "seeds_shown": [
+        17,
+        71,
+        89
+      ],
+      "seeds_with_difference_coloring": [
+        71,
+        89
+      ],
+      "mean_pair_far_over_0_02_fraction": 0.04079186052907056
+    },
+    {
+      "figure": "pcn-ambiguity-draw-example-2.png",
+      "role": "maximum",
+      "token": "test/02933112/9cec9c8b65ec9e4f4c62bee40dcdc539/00",
+      "selected_by_model": "simba",
+      "seeds_shown": [
+        17,
+        29,
+        43,
+        59,
+        71,
+        89,
+        101,
+        127
+      ],
+      "seeds_with_difference_coloring": [
+        17,
+        43
+      ],
+      "mean_pair_far_over_0_02_fraction": 0.15796674826302864
+    }
+  ]
+}

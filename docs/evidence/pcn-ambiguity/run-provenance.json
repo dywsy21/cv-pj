@@ -1,0 +1,82 @@
+{
+  "hyper-pcn": {
+    "model": {
+      "cache_source_sha256": "79921dfb9dec774dae5e1dc1bd52882220b8bd309b8ca0f1c2cd138767793b67",
+      "checkpoint_bytes": 264775090,
+      "checkpoint_metrics": {
+        "CDL1": 6.209329751332601,
+        "CDL2": 0.17073848967750868,
+        "F-Score": 0.8571214384833972
+      },
+      "checkpoint_sha256": "ad7c22bc5e42dfbfd227cc601628e69346b2e11b5a93b0d9af6f67c5e976ded9",
+      "config_sha256": "ab0712a1e4745fc766188d67abd7fd9b3211a04eb399bc491172d2ac6392fcfc",
+      "cuda_runtime": "13.2",
+      "epoch": 407,
+      "gpu_model": "NVIDIA RTX 5880 Ada Generation",
+      "model": "hyper-pcn",
+      "output_format": "model(x)[-1], little-endian float32 [16384,3], original row order",
+      "parameter_count": 22237378,
+      "pytorch": "2.15.0+cu132",
+      "repository": "https://github.com/Rinfly/Hyper-PCN",
+      "source_commit": "e890be8653af8ac55ee73d573936d50d461e80e5",
+      "state_tensor_count": 465,
+      "xyz_space": "original PCN XYZ units; no centering, scaling, reflection or external inputs"
+    },
+    "split_sha256": "ead83212d420fcee5fc461603e76bb88131f3faadeb6132e8657cfa04386c9d2",
+    "input_seed": 17,
+    "draw_seeds": [
+      17,
+      29,
+      43,
+      59,
+      71,
+      89,
+      101,
+      127
+    ],
+    "batch_size": 1,
+    "precision": "float32, TF32 disabled",
+    "inference_source_sha256": "cbed68466d4c641a7c2cfd33c2609c13b34703008f3581dd52550f8a22918c48"
+  },
+  "simba": {
+    "model": {
+      "cache_source_sha256": "79921dfb9dec774dae5e1dc1bd52882220b8bd309b8ca0f1c2cd138767793b67",
+      "checkpoint_bytes": 309598398,
+      "checkpoint_metrics": {
+        "CDL1": 6.3450028636250355,
+        "CDL2": 0.18781197919864023,
+        "EMDistance": 0.0,
+        "F-Score": 0.8529575072642239
+      },
+      "checkpoint_sha256": "07c4c5dd79a1e8a14090cb06a76cbbaccb341bff78820525b82884eaa360ff9a",
+      "config_sha256": "83d04afc08e9ff80f77b7d8031345d5457caad3bd9924d16ebcdb174f697b6f7",
+      "cuda_runtime": "12.1",
+      "epoch": 400,
+      "gpu_model": "NVIDIA RTX 5880 Ada Generation",
+      "mamba_ssm": "1.2.1",
+      "model": "simba",
+      "output_format": "model(x)[-1], little-endian float32 [16384,3], original row order",
+      "parameter_count": 30891347,
+      "pytorch": "2.3.1+cu121",
+      "repository": "https://github.com/I2-Multimedia-Lab/Simba",
+      "source_commit": "91d3228e0737ec38e63eb0802f37d51914bb7d2d",
+      "state_tensor_count": 816,
+      "xyz_space": "original PCN XYZ units; no centering, scaling, reflection or external inputs"
+    },
+    "split_sha256": "ead83212d420fcee5fc461603e76bb88131f3faadeb6132e8657cfa04386c9d2",
+    "input_seed": 17,
+    "draw_seeds": [
+      17,
+      29,
+      43,
+      59,
+      71,
+      89,
+      101,
+      127
+    ],
+    "batch_size": 1,
+    "precision": "float32, TF32 disabled",
+    "inference_source_sha256": "cbed68466d4c641a7c2cfd33c2609c13b34703008f3581dd52550f8a22918c48"
+  }
+}

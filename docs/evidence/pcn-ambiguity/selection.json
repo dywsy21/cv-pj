@@ -1,0 +1,13 @@
+{
+  "cutoffs_percent": {
+    "hyper": 62.79749023902973,
+    "simba": 61.42847769473255
+  },
+  "f_radius": 0.01,
+  "input_view": 0,
+  "objects": 1200,
+  "objects_in_both": 47,
+  "objects_in_union": 73,
+  "screening_seed": 17,
+  "selection_rule": "lowest 60/1200 per model by (single-draw F%, token), then union"
+}

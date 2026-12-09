@@ -1,0 +1,38 @@
+{
+  "split": "test",
+  "view": "00",
+  "objects": 1200,
+  "strict_eligible": 1189,
+  "source_data_root": "/home/behavior/pcn-cv-pj-20261125/data/PCN",
+  "canonical_archive_sha256": "3e2d6df7d5bbf2c556005f2040b9f57d525942890a8eded62d387b6bd0c7b8c3",
+  "manifest_sha256": "ead83212d420fcee5fc461603e76bb88131f3faadeb6132e8657cfa04386c9d2",
+  "exclusions_sha256": "dcd26ad58da58a374c870a536d67f9e1e2ecdc97c0b049dfd755a8254cc5369e",
+  "native_reader_sha256": "669262748b8ea3808134b8b067cdfbfef49d3b7b99badeda64ceebf8a684ab53",
+  "per_object_sha256": "c852957b538cd2d86106a791ade0070876985438eb6f7dbb3b81155508222bf1",
+  "xyz_digest_definition": "SHA-256 of the native reader output bytes in contiguous float32 XYZ order.",
+  "numpy_version": "2.2.6",
+  "scipy_version": "1.18.1",
+  "complete_points": 16384,
+  "support_radii": {
+    "r01": 0.01,
+    "r02": 0.02,
+    "r03": 0.03
+  },
+  "support_definition": "Fraction of all GT vertices with Euclidean distance to a raw point strictly below r, in dataset coordinates.",
+  "raw_spacing_definition": "Nearest-neighbor Euclidean spacing between unique raw coordinates, excluding self.",
+  "pca_planarity_definition": "With descending covariance eigenvalues, (lambda_2 - lambda_3) / lambda_1. The global score uses all unique raw points. The local score is the median across each raw point and its 15 nearest unique raw neighbors.",
+  "missing_threshold": 0.02,
+  "graph_definition": "GT vertices linked by symmetrized 8-nearest-neighbor edges of length at most 0.020 PCN units. The sensitivity graph uses the same neighbors and a 0.0125 edge cap.",
+  "graph_neighbors": 8,
+  "graph_edge_limit": 0.02,
+  "graph_short_edge_limit": 0.0125,
+  "missing_patch_definition": "Largest connected component of GT vertices with distance at least r to a raw sample. The main size is a fraction of all GT vertices. The share uses only unsupported GT vertices as denominator. Span is the ratio of the component and full GT bounding-box diagonals.",
+  "uniform_control_definition": "Mean over independent samples of the same number of unique coordinates, drawn uniformly without replacement from each object's complete GT. At a query GT coordinate contained in the sampled subset, measure to the next closest selected coordinate. This excludes exact self-matches in the control.",
+  "interpretation": [
+    "Nearest-neighbor support depends on sample density, surface alignment and the chosen radius.",
+    "The Euclidean graph can connect nearby sheets and split sparsely sampled patches.",
+    "GT support and graph components encode proximity and connectivity. Part identity and camera visibility require additional labels or measurements."
+  ],
+  "uniform_control_repeats": 4,
+  "uniform_control_seed": 20261209
+}

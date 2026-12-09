@@ -6,6 +6,7 @@
 - [模型架构说明](docs/pcn-model-architecture.md) · [已完成实验索引](docs/experiments.md) · [Flow Matching 实验数据](docs/evidence/flow-matching-experiments.json)
 - [复现说明](docs/reproduction.md) · [分数、训练记录和证据索引](docs/evidence/README.md)
 - [消融复现、权重和评测配置](docs/ablation.md)
+- [PCN、ShapeNet、MVP 与 KITTI 的缺失协议](docs/completion-dataset-protocols.md) · [Hyper-PCN 与 Simba 在低分样本上的八次补全](docs/pcn-ambiguity-experiment.md) · [预测点云下载](https://github.com/dywsy21/cv-pj/releases/tag/pcn-ambiguity-2026-12-09)
 
 ![残缺扫描、B17 补全和完整真值的对照](docs/figures/completion-cases.png)
 

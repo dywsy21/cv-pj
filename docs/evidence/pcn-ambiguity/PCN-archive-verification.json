@@ -1,0 +1,39 @@
+{
+  "dataset": "GRNet/PoinTr preprocessed PCN ShapeNetCompletion",
+  "mirror_project": "https://github.com/nizhf/REVNET#pcn",
+  "mirror_drive_file": "https://drive.google.com/file/d/1RJBf-a2xN00zTLuXRsdRBYETAglEcAak/view",
+  "archive_sha256": "3e2d6df7d5bbf2c556005f2040b9f57d525942890a8eded62d387b6bd0c7b8c3",
+  "archive_bytes": 10572902792,
+  "official_manifest_url": "https://raw.githubusercontent.com/yuxumin/PoinTr/4603257ed3db9e7dad349b712e1b2fe0da207015/data/PCN/PCN.json",
+  "official_manifest_sha256": "ead83212d420fcee5fc461603e76bb88131f3faadeb6132e8657cfa04386c9d2",
+  "official_manifest_bytes": 1484163,
+  "filesystem_layout": "{split}/complete/{taxonomy_id}/{model_id}.pcd and {split}/partial/{taxonomy_id}/{model_id}/{view:02d}.pcd",
+  "pcd_files": 264766,
+  "pcd_bytes": 26501237823,
+  "index_digest_method": "SHA-256 of UTF-8 lines sorted by relative PCD path. Each line is path, tab, uncompressed byte size, tab, lowercase 8-character CRC32, newline. The reported ZIP SHA-256 instead covers every archive byte.",
+  "splits": {
+    "test": {
+      "official_object_count": 1200,
+      "files": 2400,
+      "pcd_bytes": 746942094,
+      "zip_member_compressed_bytes": 284755302,
+      "path_size_crc32_index_sha256": "1f9ef072ee5f6ed23adb4139a992f98e696f2bad482328baeecefed01775e02e"
+    },
+    "train": {
+      "official_object_count": 28974,
+      "files": 260766,
+      "pcd_bytes": 25258263045,
+      "zip_member_compressed_bytes": 10003645342,
+      "path_size_crc32_index_sha256": "06d6b28f8c74811eb5fd9eab60f85c1fc0b47d94dab219df941971bd6a294ea6"
+    },
+    "val": {
+      "official_object_count": 800,
+      "files": 1600,
+      "pcd_bytes": 496032684,
+      "zip_member_compressed_bytes": 191165888,
+      "path_size_crc32_index_sha256": "10bf596b095b8ff183882875db442ee27876dbff17a0448dee22db92ec15d43e"
+    }
+  },
+  "download_source_protocol": "Verified HTTP 206 byte ranges to the published Google Drive file; official GRNet gateway catalog requires human verification.",
+  "underlying_dataset_terms": "https://huggingface.co/datasets/ShapeNet/shapenetcore-glb"
+}
