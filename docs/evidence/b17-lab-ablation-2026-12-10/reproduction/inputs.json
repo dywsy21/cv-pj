@@ -1,0 +1,30 @@
+{
+  "pcn_zip_sha256": "3e2d6df7d5bbf2c556005f2040b9f57d525942890a8eded62d387b6bd0c7b8c3",
+  "release_tarball_sha256": {
+    "b17-native-handoff-s17.tar.gz": "607775adb182a6a6623516c15d85c0e5aa19392f19805308c74301a5ddd282a6",
+    "b17-s17-weights.tar.gz": "0bed3d00a189e4277f45bdb3c577a85e2479a02bb2f992d83bd3e52d5bf50ab0",
+    "cra.source.tar.gz": "a00da939c9bf601f0d3d80da6a8829cad87d552ad11c7bf4362a59b8275cc601",
+    "hyper-pcn.source.tar.gz": "da04d2fce5c7ff77cbace1df1b563ea326f2d76b50f63bb41d45f71d5354bab2",
+    "simba.source.tar.gz": "940d51fa735c033525622a9cbc19d2d5245c77440443079d85c6262e22f48e09",
+    "symm.source.tar.gz": "f3d5f38cea15a352ed85aef3b7bf5d78f5138230b50ebdb12bdc5a095df0676c"
+  },
+  "pinned_coursework_ref": "9c27c1f7ae6e43abfb9f25ecbb210f2d3c973380",
+  "candidate_revisions": {
+    "Hyper-PCN": {
+      "upstream_commit": "e890be8653af8ac55ee73d573936d50d461e80e5",
+      "checkpoint_sha256": "ad7c22bc5e42dfbfd227cc601628e69346b2e11b5a93b0d9af6f67c5e976ded9"
+    },
+    "SymmCompletion": {
+      "upstream_commit": "2b516ed3b4b5d722a87ff9f83a42eb31e170ad90",
+      "checkpoint_sha256": "ef0a7bbc553e7247054e4b59c547d82c2285e2f98207af0b321664f7f28d7a6b"
+    },
+    "CRA-PCN": {
+      "upstream_commit": "e87d11a5134332366c507f7cf784a03ad13a4d00",
+      "checkpoint_sha256": "b7fd347fcec421add7232477f2ae7c012618060b0359b6a89a873da91383b301"
+    },
+    "Simba": {
+      "upstream_commit": "91d3228e0737ec38e63eb0802f37d51914bb7d2d",
+      "checkpoint_sha256": "07c4c5dd79a1e8a14090cb06a76cbbaccb341bff78820525b82884eaa360ff9a"
+    }
+  }
+}

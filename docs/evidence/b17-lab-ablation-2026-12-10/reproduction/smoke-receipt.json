@@ -1,0 +1,74 @@
+{
+  "b17_role": "single-B (released B17 final role)",
+  "comparison": {
+    "actual_sha256": "689ff2668f095d0165b5b8396be5eaf317dd7730815386613f6c8eed8a12d915",
+    "expected_sha256": "61f4e97ce06b7fa32e4fc0a9c16dc451d5a616b472e8c9a31f7d9165ccb32e32",
+    "match": false,
+    "note": "digest differs from cold-smoke B; do not claim historical equivalence from shape alone (runtime differs from eval)",
+    "role": "B",
+    "runtime_matches_original": false
+  },
+  "completion": {
+    "dtype": "float32",
+    "shape": [
+      16384,
+      3
+    ],
+    "xyz_sha256": "689ff2668f095d0165b5b8396be5eaf317dd7730815386613f6c8eed8a12d915"
+  },
+  "config": {
+    "eval_field_profile_sha256": "abe3b893e90c3eb59e75bc454611e215dc11fa4d6b5a670fc1c25fdf882055e6",
+    "eval_provider_sha256": "8af71cebe4006bb403eb6a070c73f9e6e23540de5a8540d9d3a7ee0f826801f5",
+    "implementation_sha256": "b674ed98faea1f8a88d5fb0d5cbab934d354fdcda4c780eb4e4101cafc529901",
+    "migrated_field_profile_sha256": "c09606c02ec8671078f81c79fb8dfd82a5baa8e5d9a78adbcc85e14cc36a37a5",
+    "migrated_provider_sha256": "450e71b57d7b8ac3a299b6745c37be13f01bc6daab35fed8754800658fbc6c49",
+    "migrated_single_b_profile_sha256": "4b4f9a04d08ebb08f441d40ec49d531631d7692a2b333284f8fc742c5b6f68bc"
+  },
+  "content_cache_reused": false,
+  "invocations": {
+    "E10_velocity": 4,
+    "MLS_invocations": 1,
+    "MLS_steps_per_invocation": 3,
+    "generated_parent_clouds": 6,
+    "native_factory_invocations": 1,
+    "short_B_velocity": 4
+  },
+  "numerics": {
+    "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+    "CUDA_DEVICE_ORDER": "PCI_BUS_ID",
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "TRITON_DEFAULT_FP_FUSION": "0"
+  },
+  "phase": "run",
+  "phase_seconds": {
+    "B_field_and_geometry": 0.2123688269930426,
+    "MLS": 0.5412794959847815,
+    "e10_field_and_geometry": 2.9611462320026476,
+    "generate_total": 31.276183702982962,
+    "model_setup": 0.7881206889869645,
+    "native_six_parents": 25.454992604994914,
+    "original_PCD_parse_and_verify": 1.31824112997856
+  },
+  "raw_pcd_sha256": "f81d15cffb59b3d8e8b88db64d7a19283d77f20cbff85617ab355684076aa5ee",
+  "raw_xyz_sha256": "a26c7ae4ba89e4506628a356e8623a55cba863eaae08016c1fb81c7ac119a318",
+  "repeat": {
+    "all_digests_equal": true,
+    "count": 1
+  },
+  "runtime": {
+    "cuda": "12.8",
+    "device_count": 1,
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "torch": "2.7.1+cu128"
+  },
+  "runtime_matches_original": false,
+  "schema": 1,
+  "weights": {
+    "B": "cc9d246c3276704c4ccd66e6644da6e863077fe5680153dc0a66cbd54a4b3337",
+    "E10": "313d403d2c601c7248e53f171405f0f9c8c704591ccf11f3ef2513674ccf087a"
+  },
+  "pcn_sample": "test/04256520/2a07656f030d682536c2acd70c777ff0/00"
+}
